@@ -1,0 +1,23 @@
+.env
+node_modules
+dist
+.vscode
+.DS_Store
+coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+.idea
+
+# Logs
+logs            
+*.log
+logs/*  
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*         
+lerna-debug.log*
+lerna-debug.log
+lerna-debug.log*
