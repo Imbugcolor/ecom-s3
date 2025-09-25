@@ -56,7 +56,7 @@ app.post(
         });
       }
 
-      const key = `cdn/${file.originalname}`;
+      const key = `media/${file.originalname}`;
       const params = {
         Bucket: BUCKET_NAME,
         Key: key,
@@ -81,6 +81,8 @@ app.post(
   }
 );
 
-app.listen(3000, () => {
-  console.log("Server chạy ở http://localhost:3000");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Server chạy ở http://localhost:${PORT}`);
 });
